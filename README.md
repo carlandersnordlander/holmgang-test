@@ -1,11 +1,13 @@
-# Holmgång – testversion 0.1
+# Holmgång – testversion 0.11
 
 ![Holmgångs meny](meny.jpg)
 
-**[Ladda ner för Windows (85 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.1/Holmgang-0.1-windows.zip)**
+**[Ladda ner för Windows (85 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.11/Holmgang-0.11-windows.zip)**
+
+Nytt i 0.11: egna knappval för tangentbord och handkontroll, och hela spelet går att styra med handkontroll.
 
 ```text
-HOLMGÅNG  –  testversion 0.1
+HOLMGÅNG  –  testversion 0.11
 
 Ett fightingspel i Valhall: Thor mot Freij. Det är inte färdigt, och därför
 behöver vi dig.
@@ -38,9 +40,15 @@ Tryck 1 för att möta datorn. Först till två vunna ronder vinner.
   M / N          ljud / musik av och på
   Esc            till menyn, och därifrån avsluta
 
-Två spelare på samma tangentbord: tryck 2. Spelare 2 har piltangenterna och
-7 8 9 0. Handkontroll fungerar också. T startar träning mot en stillastående
-motståndare.
+Två spelare: tryck 2. Spelare 2 har piltangenterna och 7 8 9 0, eller en egen
+handkontroll. T startar träning mot en stillastående motståndare.
+
+Handkontroll: koppla in den och tryck på en knapp. Spak eller styrkors går,
+hoppar och blockerar, X slår, A sparkar, Y är vapnet och B är kraft. Menyknappen
+pausar.
+
+Byta knappar: tryck O och välj Controls längst ned. Där väljer du egna knappar
+för tangentbord och handkontroll.
 
 Hackar det? Tryck O och sänk Resolution och Fighter detail, och stäng av
 Mist and glow. Show FPS visar bilder per sekund.
@@ -53,8 +61,9 @@ Spela gärna 10–15 minuter och svara kort:
   2. Är ronderna för korta, för långa eller lagom?
   3. Känns Thor tung och stark, eller bara långsam?
   4. När förlorade du utan att förstå varför?
-  5. Såg eller lät något konstigt? Ta gärna en skärmbild (Win + Shift + S).
-  6. Vad skulle få dig att spela en match till?
+  5. Passade knapparna, eller bytte du? Till vad? Vilken handkontroll?
+  6. Såg eller lät något konstigt? Ta gärna en skärmbild (Win + Shift + S).
+  7. Vad skulle få dig att spela en match till?
 
 Skriv också vilken dator du har och om det flöt på.
 
