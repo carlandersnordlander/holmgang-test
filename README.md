@@ -1,16 +1,25 @@
-# Holmgång – testversion 0.11
+# Holmgång – testversion 0.12
 
 ![Holmgångs meny](meny.jpg)
 
-**[Ladda ner för Windows (85 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.11/Holmgang-0.11-windows.zip)**
+**[Ladda ner för Windows (99 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.12/Holmgang-0.12-windows.zip)**
 
-Nytt i 0.11: egna knappval för tangentbord och handkontroll, och hela spelet går att styra med handkontroll.
+Nytt i 0.12:
+
+- **Loke**, en tredje kämpe som slåss med capoeira.
+- **Sex slagknappar:** lätt, medel och hårt med både händer och fötter. Det finns också en egen knapp för att blockera, och du kan huka och greppa.
+- **Specialattacker:** fyll mätaren Fury och släpp loss Stormfall, Midsummer eller Three Lies.
+- **Nya rörelser** för Thor och Freij, och ett större avslut när ronden avgörs.
+- **Nya menyer** där du väljer kämpe och bana, och en svårighetsgrad för datorn.
+- **Egna ljud** för alla tre, publiken och menyerna.
+
+![Thor ropar ner åskan](strid.jpg)
 
 ```text
-HOLMGÅNG  –  testversion 0.11
+HOLMGÅNG  –  testversion 0.12
 
-Ett fightingspel i Valhall: Thor mot Freij. Det är inte färdigt, och därför
-behöver vi dig.
+Ett fightingspel i Valhall med tre kämpar: Thor, Freij och Loke. Det är inte
+färdigt, och därför behöver vi dig.
 
 
 STARTA
@@ -23,47 +32,58 @@ Mer information och sedan Kör ändå.
 
 
 SPELA
-Tryck 1 för att möta datorn. Först till två vunna ronder vinner.
+Välj VERSUS CPU i menyn med piltangenterna och Enter, eller med musen. Sedan
+väljer du kämpe och bana. Först till två vunna ronder vinner.
 
   A / D          gå (tryck två gånger snabbt för att rusa)
   W              hoppa
-  S              blockera (håll ned)
-  J              slag
-  K              spark
-  L              hammaren eller svärdet
-  I              kraft
+  S              huka
+  Mellanslag     blockera (håll ned)
+
+  U  I  O        slag: lätt, medel, hårt
+  J  K  L        sparkar: lätt, medel, hårt. Thor slår med hammaren i stället
+  H              kraft
+  Mellanslag+U   grepp, på nära håll. Går igenom en blockering
+  Mellanslag+H   specialattack, när mätaren FURY längst ned är full
 
   F1             alla drag och kombinationer
-  P              paus
-  O              bild och grafik (i menyn och i paus)
+  P eller Esc    paus
   F11            helskärm av och på
   M / N          ljud / musik av och på
-  Esc            till menyn, och därifrån avsluta
 
-Två spelare: tryck 2. Spelare 2 har piltangenterna och 7 8 9 0, eller en egen
-handkontroll. T startar träning mot en stillastående motståndare.
+Bra att veta: lätta slag är snabba men svaga, hårda är långsamma men starka.
+Missar du ett hårt slag står du öppen. Blockera precis innan slaget träffar, så
+tappar motståndaren balansen.
+
+Två spelare: välj TWO PLAYERS. Spelare 2 går med piltangenterna och har den
+numeriska knappsatsen: 4 5 6 slår, 1 2 3 sparkar, 0 blockerar och + är kraft.
+Utan knappsats: Ö Ä ' slår, , . - sparkar, ¨ blockerar och Å är kraft.
+
+TRAINING är för att öva mot en som står still.
 
 Handkontroll: koppla in den och tryck på en knapp. Spak eller styrkors går,
-hoppar och blockerar, X slår, A sparkar, Y är vapnet och B är kraft. Menyknappen
-pausar.
+hoppar och hukar. X, Y och RB slår, A, B och RT sparkar, LB blockerar och LT är
+kraft. Menyknappen pausar.
 
-Byta knappar: tryck O och välj Controls längst ned. Där väljer du egna knappar
-för tangentbord och handkontroll.
+Byta knappar: välj SETTINGS och sedan CONTROLS. Där väljer du egna knappar för
+tangentbord och handkontroll. Under GAME väljer du hur svår datorn är.
 
-Hackar det? Tryck O och sänk Resolution och Fighter detail, och stäng av
-Mist and glow. Show FPS visar bilder per sekund.
+Hackar det? Välj SETTINGS och VIDEO. Sänk Resolution och Fighter detail, och
+stäng av Mist and glow. Show FPS visar bilder per sekund.
 
 
 VAD VI VILL VETA
-Spela gärna 10–15 minuter och svara kort:
+Spela gärna 10–15 minuter, helst med alla tre, och svara kort:
 
   1. Förstod du vad du skulle göra utan att läsa listan över drag?
   2. Är ronderna för korta, för långa eller lagom?
-  3. Känns Thor tung och stark, eller bara långsam?
-  4. När förlorade du utan att förstå varför?
-  5. Passade knapparna, eller bytte du? Till vad? Vilken handkontroll?
-  6. Såg eller lät något konstigt? Ta gärna en skärmbild (Win + Shift + S).
-  7. Vad skulle få dig att spela en match till?
+  3. Vem är roligast att spela, och vem är tråkigast? Varför?
+  4. Är någon av dem för stark eller för svag?
+  5. När förlorade du utan att förstå varför?
+  6. Är datorn för lätt eller för svår?
+  7. Passade knapparna, eller bytte du? Till vad? Vilken handkontroll?
+  8. Såg eller lät något konstigt? Ta gärna en skärmbild (Win + Shift + S).
+  9. Vad skulle få dig att spela en match till?
 
 Skriv också vilken dator du har och om det flöt på.
 
