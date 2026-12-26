@@ -1,24 +1,20 @@
-# Holmgång – testversion 0.13
+# Holmgång – testversion 0.14
 
 ![Holmgångs titelbild](meny.jpg)
 
-**[Ladda ner för Windows (108 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.13/Holmgang-0.13-windows.zip)**
+**[Ladda ner för Windows (122 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.14/Holmgang-0.14-windows.zip)**
 
-Nytt i 0.13:
+Nytt i 0.14:
 
-- **Två nya banor:** Yggdrasil, med nornorna vid Urds brunn, och Bifrost, regnbågsbron.
-- **Nya målade menyer**, från titelbilden till mötet före matchen.
-- **Thor boxas** med den fria vänsterhanden och slår med hammaren i höger, med nya kombinationer.
-- **Målade svep och träffar**, och kämparnas egna skuggor på golvet.
-- **Mjukare rörelser** och kortare starttid. Har du en snabb skärm finns en ny inställning för bildtakten.
-- **Rättat:** svärdsspetsen och andra delar av kämparna kunde klippas av i närbilder.
+- **Thor har ett nytt, målat ansikte**, med nytt skägg och hår i lösa lockar.
+- **Hans miner följer striden:** han biter ihop, vrålar i de tunga slagen och grimaserar när han träffas.
 
-**Känt fel:** på en dator har spelet stängts mitt i en match under hård belastning, när grafikkortets drivrutin hängde sig. Med de vanliga inställningarna gick ett tio minuter långt prov bra. Händer det dig, skriv gärna vilket grafikkort du har.
+**Känt fel:** på en dator har spelet stängts mitt i en match under hård belastning, när grafikkortets drivrutin hängde sig. Med de vanliga inställningarna gick ett tio minuter långt prov av 0.13 bra. Händer det dig, skriv gärna vilket grafikkort du har.
 
-![Thor slår ned hammaren på Bifrost](strid.jpg)
+![Thor biter ihop mot Freij i Valhall](strid.jpg)
 
 ```text
-HOLMGÅNG  –  testversion 0.13
+HOLMGÅNG  –  testversion 0.14
 
 Ett fightingspel i Valhall med tre kämpar: Thor, Freij och Loke. Det är inte
 färdigt, och därför behöver vi dig.
