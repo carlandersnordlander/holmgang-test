@@ -1,22 +1,24 @@
-# Holmgång – testversion 0.12
+# Holmgång – testversion 0.13
 
-![Holmgångs meny](meny.jpg)
+![Holmgångs titelbild](meny.jpg)
 
-**[Ladda ner för Windows (99 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.12/Holmgang-0.12-windows.zip)**
+**[Ladda ner för Windows (108 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.13/Holmgang-0.13-windows.zip)**
 
-Nytt i 0.12:
+Nytt i 0.13:
 
-- **Loke**, en tredje kämpe som slåss med capoeira.
-- **Sex slagknappar:** lätt, medel och hårt med både händer och fötter. Det finns också en egen knapp för att blockera, och du kan huka och greppa.
-- **Specialattacker:** fyll mätaren Fury och släpp loss Stormfall, Midsummer eller Three Lies.
-- **Nya rörelser** för Thor och Freij, och ett större avslut när ronden avgörs.
-- **Nya menyer** där du väljer kämpe och bana, och en svårighetsgrad för datorn.
-- **Egna ljud** för alla tre, publiken och menyerna.
+- **Två nya banor:** Yggdrasil, med nornorna vid Urds brunn, och Bifrost, regnbågsbron.
+- **Nya målade menyer**, från titelbilden till mötet före matchen.
+- **Thor boxas** med den fria vänsterhanden och slår med hammaren i höger, med nya kombinationer.
+- **Målade svep och träffar**, och kämparnas egna skuggor på golvet.
+- **Mjukare rörelser** och kortare starttid. Har du en snabb skärm finns en ny inställning för bildtakten.
+- **Rättat:** svärdsspetsen och andra delar av kämparna kunde klippas av i närbilder.
 
-![Thor ropar ner åskan](strid.jpg)
+**Känt fel:** på en dator har spelet stängts mitt i en match under hård belastning, när grafikkortets drivrutin hängde sig. Med de vanliga inställningarna gick ett tio minuter långt prov bra. Händer det dig, skriv gärna vilket grafikkort du har.
+
+![Thor slår ned hammaren på Bifrost](strid.jpg)
 
 ```text
-HOLMGÅNG  –  testversion 0.12
+HOLMGÅNG  –  testversion 0.13
 
 Ett fightingspel i Valhall med tre kämpar: Thor, Freij och Loke. Det är inte
 färdigt, och därför behöver vi dig.
@@ -32,8 +34,9 @@ Mer information och sedan Kör ändå.
 
 
 SPELA
-Välj VERSUS CPU i menyn med piltangenterna och Enter, eller med musen. Sedan
-väljer du kämpe och bana. Först till två vunna ronder vinner.
+Tryck på valfri knapp i titelbilden. Välj VERSUS CPU med piltangenterna och
+Enter, eller med musen. Sedan väljer du kämpe och en av sex banor. Först till
+två vunna ronder vinner.
 
   A / D          gå (tryck två gånger snabbt för att rusa)
   W              hoppa
@@ -69,7 +72,8 @@ Byta knappar: välj SETTINGS och sedan CONTROLS. Där väljer du egna knappar f�
 tangentbord och handkontroll. Under GAME väljer du hur svår datorn är.
 
 Hackar det? Välj SETTINGS och VIDEO. Sänk Resolution och Fighter detail, och
-stäng av Mist and glow. Show FPS visar bilder per sekund.
+stäng av Mist and glow. Show FPS visar bilder per sekund. Har du en skärm med mer
+än 60 Hz kan du prova Match screen under Frame rate.
 
 
 VAD VI VILL VETA
@@ -82,8 +86,9 @@ Spela gärna 10–15 minuter, helst med alla tre, och svara kort:
   5. När förlorade du utan att förstå varför?
   6. Är datorn för lätt eller för svår?
   7. Passade knapparna, eller bytte du? Till vad? Vilken handkontroll?
-  8. Såg eller lät något konstigt? Ta gärna en skärmbild (Win + Shift + S).
-  9. Vad skulle få dig att spela en match till?
+  8. Vilken bana är finast, och syns kämparna tydligt på alla?
+  9. Såg eller lät något konstigt? Ta gärna en skärmbild (Win + Shift + S).
+ 10. Vad skulle få dig att spela en match till?
 
 Skriv också vilken dator du har och om det flöt på.
 
