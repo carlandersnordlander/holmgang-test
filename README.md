@@ -4,6 +4,10 @@
 
 **[Ladda ner för Windows (122 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.14/Holmgang-0.14-windows.zip)**
 
+**[Ladda ner för Mac (168 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.14/Holmgang-0.14-mac.zip)**
+
+**Mac:** packa upp zip-filen och starta Holmgang. Den är gjord för Mac med M1 eller senare (macOS 11+) och med Intel (macOS 10.13+). Första gången stoppar macOS spelet, eftersom det inte är godkänt av Apple: klicka på Klar, öppna Systeminställningar → Integritet och säkerhet och välj Öppna ändå. Mac-versionen är inte provad på en Mac än, så berätta gärna hur det går.
+
 Nytt i 0.14:
 
 - **Thor har ett nytt, målat ansikte**, med nytt skägg och hår i lösa lockar.
