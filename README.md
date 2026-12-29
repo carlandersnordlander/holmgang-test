@@ -1,12 +1,17 @@
-# Holmgång – testversion 0.15
+# Holmgång – testversion 0.16
 
 ![Holmgångs titelbild](meny.jpg)
 
-**[Ladda ner för Windows (376 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.15/Holmgang-0.15-windows.zip)**
+**[Ladda ner för Windows (377 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.16/Holmgang-0.16-windows.zip)**
 
-**[Ladda ner för Mac (512 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.15/Holmgang-0.15-mac.zip)**
+**[Ladda ner 0.15 för Mac (512 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.15/Holmgang-0.15-mac.zip)**
 
 **Mac:** packa upp zip-filen och starta Holmgang. Den är gjord för Mac med M1 eller senare (macOS 11+) och med Intel (macOS 10.13+). Första gången stoppar macOS spelet, eftersom det inte är godkänt av Apple: klicka på Klar, öppna Systeminställningar → Integritet och säkerhet och välj Öppna ändå. Mac-versionen är inte provad på en Mac än, så berätta gärna hur det går.
+
+Nytt i 0.16 (Windows):
+
+- **Freija** har en ny grundställning och gard med yxorna, och nya rörelser i huggen och kastet.
+- **Thor** står tyngre och har tydligare svingar med hammaren.
 
 Nytt i 0.15:
 
@@ -20,7 +25,7 @@ Nytt i 0.15:
 ![Tyr hugger mot Thor på Bifrost](strid.jpg)
 
 ```text
-HOLMGÅNG  –  testversion 0.15
+HOLMGÅNG  –  testversion 0.16
 
 Ett fightingspel i nordisk mytologi med sex kämpar: Thor, Freij, Loke, Tyr,
 Heimdall och Freija. Det är inte färdigt, och därför behöver vi dig.
