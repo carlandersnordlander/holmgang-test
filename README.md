@@ -1,27 +1,29 @@
-# Holmgång – testversion 0.14
+# Holmgång – testversion 0.15
 
 ![Holmgångs titelbild](meny.jpg)
 
-**[Ladda ner för Windows (122 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.14/Holmgang-0.14-windows.zip)**
+**[Ladda ner för Windows (376 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.15/Holmgang-0.15-windows.zip)**
 
-**[Ladda ner för Mac (168 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.14/Holmgang-0.14-mac.zip)**
+**[Ladda ner för Mac (512 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.15/Holmgang-0.15-mac.zip)**
 
 **Mac:** packa upp zip-filen och starta Holmgang. Den är gjord för Mac med M1 eller senare (macOS 11+) och med Intel (macOS 10.13+). Första gången stoppar macOS spelet, eftersom det inte är godkänt av Apple: klicka på Klar, öppna Systeminställningar → Integritet och säkerhet och välj Öppna ändå. Mac-versionen är inte provad på en Mac än, så berätta gärna hur det går.
 
-Nytt i 0.14:
+Nytt i 0.15:
 
-- **Thor har ett nytt, målat ansikte**, med nytt skägg och hår i lösa lockar.
-- **Hans miner följer striden:** han biter ihop, vrålar i de tunga slagen och grimaserar när han träffas.
+- **Tre nya kämpar.** Tyr har en metallskena i stället för höger hand och slåss med svärdet i vänster. Heimdall slåss med hornet Gjallarhorn. Freija är snabb, slåss med två yxor och kan kasta den ena.
+- **Thor, Freij och Loke är gjorda på nytt**, med nya kroppar och ansikten. Freij har ett nytt svärd.
+- **Svårigheten** mot datorn väljer du nu när du väljer kämpe eller bana.
+- **Yggdrasil och Bifrost** har egna miljöljud och rörligt ljus.
 
 **Känt fel:** på en dator har spelet stängts mitt i en match under hård belastning, när grafikkortets drivrutin hängde sig. Med de vanliga inställningarna gick ett tio minuter långt prov av 0.13 bra. Händer det dig, skriv gärna vilket grafikkort du har.
 
-![Thor biter ihop mot Freij i Valhall](strid.jpg)
+![Tyr hugger mot Thor på Bifrost](strid.jpg)
 
 ```text
-HOLMGÅNG  –  testversion 0.14
+HOLMGÅNG  –  testversion 0.15
 
-Ett fightingspel i Valhall med tre kämpar: Thor, Freij och Loke. Det är inte
-färdigt, och därför behöver vi dig.
+Ett fightingspel i nordisk mytologi med sex kämpar: Thor, Freij, Loke, Tyr,
+Heimdall och Freija. Det är inte färdigt, och därför behöver vi dig.
 
 
 STARTA
@@ -69,7 +71,8 @@ hoppar och hukar. X, Y och RB slår, A, B och RT sparkar, LB blockerar och LT ä
 kraft. Menyknappen pausar.
 
 Byta knappar: välj SETTINGS och sedan CONTROLS. Där väljer du egna knappar för
-tangentbord och handkontroll. Under GAME väljer du hur svår datorn är.
+tangentbord och handkontroll. Hur svår datorn är väljer du med
+pil upp och ned när du väljer kämpe eller bana.
 
 Hackar det? Välj SETTINGS och VIDEO. Sänk Resolution och Fighter detail, och
 stäng av Mist and glow. Show FPS visar bilder per sekund. Har du en skärm med mer
@@ -77,7 +80,7 @@ stäng av Mist and glow. Show FPS visar bilder per sekund. Har du en skärm med 
 
 
 VAD VI VILL VETA
-Spela gärna 10–15 minuter, helst med alla tre, och svara kort:
+Spela gärna 10–15 minuter, helst med alla sex, och svara kort:
 
   1. Förstod du vad du skulle göra utan att läsa listan över drag?
   2. Är ronderna för korta, för långa eller lagom?
