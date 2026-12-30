@@ -1,12 +1,18 @@
-# Holmgång – testversion 0.17
+# Holmgång – testversion 0.18
 
 ![Holmgångs titelbild](meny.jpg)
 
-**[Ladda ner för Windows (439 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.17/Holmgang-0.17-windows.zip)**
+**[Ladda ner för Windows (441 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.18/Holmgang-0.18-windows.zip)**
 
-**[Ladda ner 0.15 för Mac (512 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.15/Holmgang-0.15-mac.zip)**
+**[Ladda ner för Mac (582 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.18/Holmgang-0.18-mac.zip)**
 
 **Mac:** packa upp zip-filen och starta Holmgang. Den är gjord för Mac med M1 eller senare (macOS 11+) och med Intel (macOS 10.13+). Första gången stoppar macOS spelet, eftersom det inte är godkänt av Apple: klicka på Klar, öppna Systeminställningar → Integritet och säkerhet och välj Öppna ändå. Mac-versionen är inte provad på en Mac än, så berätta gärna hur det går.
+
+Nytt i 0.18 (Windows och Mac):
+
+- **Spela mot en annan dator.** Välj PLAY ONLINE i huvudmenyn. Den ena väljer HOST A MATCH och läser upp sin adress, den andra väljer JOIN A MATCH och skriver in den. Windows och Mac går att blanda, men båda måste ha version 0.18. På samma nätverk räcker adressen. Över internet behöver båda ha Tailscale, eller så öppnar den som väntar UDP-port 47810 i sin router. Det här är nytt och inte provat mellan två riktiga datorer än, så berätta gärna hur det går.
+- **Hel** har fått två ljud som saknades.
+- **Mac-versionen** har nu allt som kom i 0.16 och 0.17.
 
 Nytt i 0.17 (Windows):
 
@@ -32,7 +38,7 @@ Nytt i 0.15:
 ![Tyr hugger mot Thor på Bifrost](strid.jpg)
 
 ```text
-HOLMGÅNG  –  testversion 0.17
+HOLMGÅNG  –  testversion 0.18
 
 Ett fightingspel i nordisk mytologi med sju kämpar: Thor, Freij, Loke, Tyr,
 Heimdall, Freija och Hel. Det är inte färdigt, och därför behöver vi dig.
@@ -76,6 +82,13 @@ Två spelare: välj TWO PLAYERS. Spelare 2 går med piltangenterna och har den
 numeriska knappsatsen: 4 5 6 slår, 1 2 3 sparkar, 0 blockerar och + är kraft.
 Utan knappsats: Ö Ä ' slår, , . - sparkar, ¨ blockerar och Å är kraft.
 
+Mot en annan dator: välj PLAY ONLINE. Den ena väljer HOST A MATCH och läser upp
+sin adress. Den andra väljer JOIN A MATCH, skriver adressen och trycker Enter.
+Windows och Mac går att blanda, men båda måste ha samma version av spelet. På
+samma nätverk fungerar det direkt. Över internet behöver båda ha Tailscale, eller
+så öppnar den som väntar UDP-port 47810 i sin router. Frågar datorn om spelet får
+använda nätverket: svara ja. Båda spelar med spelare 1:s knappar.
+
 TRAINING är för att öva mot en som står still.
 
 Handkontroll: koppla in den och tryck på en knapp. Spak eller styrkors går,
@@ -103,7 +116,8 @@ Spela gärna 10–15 minuter, helst med alla sju, och svara kort:
   7. Passade knapparna, eller bytte du? Till vad? Vilken handkontroll?
   8. Vilken bana är finast, och syns kämparna tydligt på alla?
   9. Såg eller lät något konstigt? Ta gärna en skärmbild (Win + Shift + S).
- 10. Vad skulle få dig att spela en match till?
+ 10. Spelade ni mot varandra på två datorer? Flöt det på, och svarade knapparna?
+ 11. Vad skulle få dig att spela en match till?
 
 Skriv också vilken dator du har och om det flöt på.
 
