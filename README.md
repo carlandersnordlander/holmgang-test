@@ -1,12 +1,19 @@
-# Holmgång – testversion 0.16
+# Holmgång – testversion 0.17
 
 ![Holmgångs titelbild](meny.jpg)
 
-**[Ladda ner för Windows (377 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.16/Holmgang-0.16-windows.zip)**
+**[Ladda ner för Windows (439 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.17/Holmgang-0.17-windows.zip)**
 
 **[Ladda ner 0.15 för Mac (512 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.15/Holmgang-0.15-mac.zip)**
 
 **Mac:** packa upp zip-filen och starta Holmgang. Den är gjord för Mac med M1 eller senare (macOS 11+) och med Intel (macOS 10.13+). Första gången stoppar macOS spelet, eftersom det inte är godkänt av Apple: klicka på Klar, öppna Systeminställningar → Integritet och säkerhet och välj Öppna ändå. Mac-versionen är inte provad på en Mac än, så berätta gärna hur det går.
+
+Nytt i 0.17 (Windows):
+
+- **Hel** är ny och går att välja som sjunde kämpe. Hon är svag när datorn spelar henne på Normal och Hard, har ingen specialattack än och lånar Freijs ljud.
+- **Thor** har en helt ny figur med nya rörelser.
+- **Freij** har en ny figur.
+- **Freija** har tre slag med yxorna och tre sparkar.
 
 Nytt i 0.16 (Windows):
 
@@ -25,10 +32,10 @@ Nytt i 0.15:
 ![Tyr hugger mot Thor på Bifrost](strid.jpg)
 
 ```text
-HOLMGÅNG  –  testversion 0.16
+HOLMGÅNG  –  testversion 0.17
 
-Ett fightingspel i nordisk mytologi med sex kämpar: Thor, Freij, Loke, Tyr,
-Heimdall och Freija. Det är inte färdigt, och därför behöver vi dig.
+Ett fightingspel i nordisk mytologi med sju kämpar: Thor, Freij, Loke, Tyr,
+Heimdall, Freija och Hel. Det är inte färdigt, och därför behöver vi dig.
 
 
 STARTA
@@ -54,7 +61,7 @@ två vunna ronder vinner.
   J  K  L        sparkar: lätt, medel, hårt. Thor slår med hammaren i stället
   H              kraft
   Mellanslag+U   grepp, på nära håll. Går igenom en blockering
-  Mellanslag+H   specialattack, när mätaren FURY längst ned är full
+  Mellanslag+H   specialattack, när mätaren FURY längst ned är full. Hel har ingen
 
   F1             alla drag och kombinationer
   P eller Esc    paus
@@ -85,7 +92,7 @@ stäng av Mist and glow. Show FPS visar bilder per sekund. Har du en skärm med 
 
 
 VAD VI VILL VETA
-Spela gärna 10–15 minuter, helst med alla sex, och svara kort:
+Spela gärna 10–15 minuter, helst med alla sju, och svara kort:
 
   1. Förstod du vad du skulle göra utan att läsa listan över drag?
   2. Är ronderna för korta, för långa eller lagom?
