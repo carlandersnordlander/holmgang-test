@@ -1,12 +1,20 @@
-# Holmgång – testversion 0.18
+# Holmgång – testversion 0.19
 
 ![Holmgångs titelbild](meny.jpg)
 
-**[Ladda ner för Windows (441 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.18/Holmgang-0.18-windows.zip)**
+**[Ladda ner för Windows (441 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.19/Holmgang-0.19-windows.zip)**
 
-**[Ladda ner för Mac (582 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.18/Holmgang-0.18-mac.zip)**
+**[Ladda ner för Mac (582 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.19/Holmgang-0.19-mac.zip)**
 
 **Mac:** packa upp zip-filen och starta Holmgang. Den är gjord för Mac med M1 eller senare (macOS 11+) och med Intel (macOS 10.13+). Första gången stoppar macOS spelet, eftersom det inte är godkänt av Apple: klicka på Klar, öppna Systeminställningar → Integritet och säkerhet och välj Öppna ändå. Mac-versionen är inte provad på en Mac än, så berätta gärna hur det går.
+
+Nytt i 0.19 (Windows och Mac):
+
+- **Samma grundslag för alla sju.** Lätta och hårda slag och sparkar, uppercut, bensvep och rundspark fungerar likadant för alla. Attackerna på H skiljer dem åt.
+- **Högre hopp och volter.** Hoppa framåt eller bakåt, så blir det en volt. Lätta slag och sparkar i luften hänger kvar längst, hårda gör mest skada.
+- **Heimdall har fyra egna attacker:** en hög och en låg hornstöt, en knuff och Bifrost, som slår ned där motståndaren stod.
+
+Spelar ni på två datorer måste båda ha 0.19.
 
 Nytt i 0.18 (Windows och Mac):
 
@@ -38,7 +46,7 @@ Nytt i 0.15:
 ![Tyr hugger mot Thor på Bifrost](strid.jpg)
 
 ```text
-HOLMGÅNG  –  testversion 0.18
+HOLMGÅNG  –  testversion 0.19
 
 Ett fightingspel i nordisk mytologi med sju kämpar: Thor, Freij, Loke, Tyr,
 Heimdall, Freija och Hel. Det är inte färdigt, och därför behöver vi dig.
@@ -59,15 +67,17 @@ Enter, eller med musen. Sedan väljer du kämpe och en av sex banor. Först till
 två vunna ronder vinner.
 
   A / D          gå (tryck två gånger snabbt för att rusa)
-  W              hoppa
+  W              hoppa. Med A eller D blir det en volt bakåt eller framåt
   S              huka
   Mellanslag     blockera (håll ned)
 
-  U  I  O        slag: lätt, medel, hårt
-  J  K  L        sparkar: lätt, medel, hårt. Thor slår med hammaren i stället
-  H              kraft
+  U              lätt slag             I eller O   hårt slag
+  J              lätt spark            K eller L   hög, hård spark
+  S + I          uppercut som slår den andra högt upp
+  Bakåt + J      bensvep               Bakåt + K   rundspark
+  H              kraft: kämpens egna attacker. Prova även med A, D och S
   Mellanslag+U   grepp, på nära håll. Går igenom en blockering
-  Mellanslag+H   specialattack, när mätaren FURY längst ned är full. Hel har ingen
+  Mellanslag+H   stora attacken, när mätaren FURY längst ned är full. Hel har ingen
 
   F1             alla drag och kombinationer
   P eller Esc    paus
@@ -75,6 +85,7 @@ två vunna ronder vinner.
   M / N          ljud / musik av och på
 
 Bra att veta: lätta slag är snabba men svaga, hårda är långsamma men starka.
+Grundslagen är lika för alla sju, och det är attackerna på H som skiljer dem åt.
 Missar du ett hårt slag står du öppen. Blockera precis innan slaget träffar, så
 tappar motståndaren balansen.
 
