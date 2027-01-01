@@ -1,20 +1,32 @@
-# Holmgång – testversion 0.19
+# Holmgång – testversion 0.20
 
 ![Holmgångs titelbild](meny.jpg)
 
-**[Ladda ner för Windows (441 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.19/Holmgang-0.19-windows.zip)**
+**[Ladda ner för Windows (441 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.20/Holmgang-0.20-windows.zip)**
 
-**[Ladda ner för Mac (582 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.19/Holmgang-0.19-mac.zip)**
+**[Ladda ner för Mac (582 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.20/Holmgang-0.20-mac.zip)**
 
 **Mac:** packa upp zip-filen och starta Holmgang. Den är gjord för Mac med M1 eller senare (macOS 11+) och med Intel (macOS 10.13+). Första gången stoppar macOS spelet, eftersom det inte är godkänt av Apple: klicka på Klar, öppna Systeminställningar → Integritet och säkerhet och välj Öppna ändå. Mac-versionen är inte provad på en Mac än, så berätta gärna hur det går.
+
+Nytt i 0.20 (Windows och Mac):
+
+- **Alla sju kämpar har nu fyra egna attacker på H.** Tryck H ensamt, framåt + H, bakåt + H och S + H. Alla står i listan på F1.
+- **Thor** kastar hammaren så att den träffar på tillbakavägen också, kastar motståndaren bakåt och slår hammaren i marken.
+- **Loke** skickar en orm, glider undan ett slag och lämnar en kopia av sig själv.
+- **Tyr** fångar ett slag och hugger tillbaka, stoppar skott med skölden och drar in motståndaren med kedjan Gleipner.
+- **Freija** dyker som en falk. **Freij** har nya solattacker och ett vridande hugg uppåt.
+- **Hel** skickar en vålnad, lägger en fälla på golvet och håller fast motståndaren. Hon har fått en stor attack och är inte längre svag när datorn spelar henne.
+- **Spelet kräver mindre av datorn** i striderna.
+
+Spelar ni på två datorer måste båda ha 0.20.
+
+Bra att veta: på Normal är Tyr svag och Loke stark när datorn spelar dem.
 
 Nytt i 0.19 (Windows och Mac):
 
 - **Samma grundslag för alla sju.** Lätta och hårda slag och sparkar, uppercut, bensvep och rundspark fungerar likadant för alla. Attackerna på H skiljer dem åt.
 - **Högre hopp och volter.** Hoppa framåt eller bakåt, så blir det en volt. Lätta slag och sparkar i luften hänger kvar längst, hårda gör mest skada.
 - **Heimdall har fyra egna attacker:** en hög och en låg hornstöt, en knuff och Bifrost, som slår ned där motståndaren stod.
-
-Spelar ni på två datorer måste båda ha 0.19.
 
 Nytt i 0.18 (Windows och Mac):
 
@@ -46,7 +58,7 @@ Nytt i 0.15:
 ![Tyr hugger mot Thor på Bifrost](strid.jpg)
 
 ```text
-HOLMGÅNG  –  testversion 0.19
+HOLMGÅNG  –  testversion 0.20
 
 Ett fightingspel i nordisk mytologi med sju kämpar: Thor, Freij, Loke, Tyr,
 Heimdall, Freija och Hel. Det är inte färdigt, och därför behöver vi dig.
@@ -77,7 +89,7 @@ två vunna ronder vinner.
   Bakåt + J      bensvep               Bakåt + K   rundspark
   H              kraft: kämpens egna attacker. Prova även med A, D och S
   Mellanslag+U   grepp, på nära håll. Går igenom en blockering
-  Mellanslag+H   stora attacken, när mätaren FURY längst ned är full. Hel har ingen
+  Mellanslag+H   stora attacken, när mätaren FURY längst ned är full
 
   F1             alla drag och kombinationer
   P eller Esc    paus
