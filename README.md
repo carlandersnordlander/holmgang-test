@@ -1,12 +1,22 @@
-# Holmgång – testversion 0.20
+# Holmgång – testversion 0.21
 
 ![Holmgångs titelbild](meny.jpg)
 
-**[Ladda ner för Windows (441 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.20/Holmgang-0.20-windows.zip)**
+**[Ladda ner för Windows (450 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.21/Holmgang-0.21-windows.zip)**
 
-**[Ladda ner för Mac (582 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.20/Holmgang-0.20-mac.zip)**
+**[Ladda ner för Mac (591 MB)](https://github.com/carlandersnordlander/holmgang-test/releases/download/v0.21/Holmgang-0.21-mac.zip)**
 
 **Mac:** packa upp zip-filen och starta Holmgang. Den är gjord för Mac med M1 eller senare (macOS 11+) och med Intel (macOS 10.13+). Första gången stoppar macOS spelet, eftersom det inte är godkänt av Apple: klicka på Klar, öppna Systeminställningar → Integritet och säkerhet och välj Öppna ändå. Mac-versionen är inte provad på en Mac än, så berätta gärna hur det går.
+
+Nytt i 0.21 (Windows och Mac):
+
+- **Två nya banor.** Nagelfar, de dödas skepp, och Nifelheim, där kämparna speglas i isen. Banorna Dawn, Ragnarök och Fimbulwinter är borttagna, så nu är de fem.
+- **Hoppa över motståndaren** och slåss från andra sidan.
+- **Datorn försvarar sig bättre.** Den kan blockera uppercuten på alla nivåer. Rundsparken och stora attacken kan nu träffa den.
+- **Greppet** lyfter motståndaren och kastar ned hen på rygg.
+- **Många synliga fel är rättade** i kämparnas händer, axlar, kläder, vapen och fall.
+
+Spelar ni på två datorer måste båda ha 0.21.
 
 Nytt i 0.20 (Windows och Mac):
 
@@ -17,10 +27,6 @@ Nytt i 0.20 (Windows och Mac):
 - **Freija** dyker som en falk. **Freij** har nya solattacker och ett vridande hugg uppåt.
 - **Hel** skickar en vålnad, lägger en fälla på golvet och håller fast motståndaren. Hon har fått en stor attack och är inte längre svag när datorn spelar henne.
 - **Spelet kräver mindre av datorn** i striderna.
-
-Spelar ni på två datorer måste båda ha 0.20.
-
-Bra att veta: på Normal är Tyr svag och Loke stark när datorn spelar dem.
 
 Nytt i 0.19 (Windows och Mac):
 
@@ -58,7 +64,7 @@ Nytt i 0.15:
 ![Tyr hugger mot Thor på Bifrost](strid.jpg)
 
 ```text
-HOLMGÅNG  –  testversion 0.20
+HOLMGÅNG  –  testversion 0.21
 
 Ett fightingspel i nordisk mytologi med sju kämpar: Thor, Freij, Loke, Tyr,
 Heimdall, Freija och Hel. Det är inte färdigt, och därför behöver vi dig.
@@ -75,7 +81,7 @@ Mer information och sedan Kör ändå.
 
 SPELA
 Tryck på valfri knapp i titelbilden. Välj VERSUS CPU med piltangenterna och
-Enter, eller med musen. Sedan väljer du kämpe och en av sex banor. Först till
+Enter, eller med musen. Sedan väljer du kämpe och en av fem banor. Först till
 två vunna ronder vinner.
 
   A / D          gå (tryck två gånger snabbt för att rusa)
